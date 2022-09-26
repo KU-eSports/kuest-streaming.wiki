@@ -1,0 +1,5 @@
+Q. PowerShellでスクリプトが実行できない
+A. 先に下のコマンドを実行してみてください
+```shell
+Set-ExecutionPolicy unrestricted -Scope CurrentUser -Force
+```
