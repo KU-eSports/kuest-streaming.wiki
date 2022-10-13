@@ -26,7 +26,7 @@ cd kuest-streaming
 ```
 必要なライブラリのインストール
 ```shell
-npm i
+npm install
 ```
 ビルド
 ```shell
